@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X Video Downloader</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel=stylesheet href=style.css>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">𝕏</div>
+      <div class="logo-text">VIDEO<span>GET</span></div>
+    </div>
+    <p class="tagline">Download any X / Twitter video instantly</p>
+  </div>
+
+  <div class="card">
+    <label class="input-label">Paste X / Twitter post URL</label>
+    <div class="input-row">
+      <input
+        class="url-input"
+        id="urlInput"
+        type="url"
+        placeholder="https://x.com/user/status/123456789..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button class="fetch-btn" id="fetchBtn" onclick="fetchVideo()">
+        ⬇ FETCH
+      </button>
+    </div>
+
+    <div class="status" id="status"></div>
+
+    <div class="result" id="result">
+      <div class="tweet-info" id="tweetInfo"></div>
+      <div>
+        <div class="qualities-label">Available Qualities</div>
+        <div class="quality-list" id="qualityList"></div>
+      </div>
+    </div>
+  </div>
+  <div class="how-it-works">
+    <div class="how-title">How to use</div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Open the X post with a video</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Copy the post URL from your browser</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Paste it above and click Fetch</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">Choose quality & download</div>
+      </div>
+    </div>
+  </div>
+  <div class="warning">
+    <strong>⚠ Note:</strong> This tool uses the public <strong>twitsave.com</strong> API.
+    Only download videos you have rights to. Respect copyright & X's Terms of Service.
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
